@@ -12,18 +12,13 @@
 body {
   display: flex;
   flex-direction: column;
-  gap: 4rem;
+  gap: 2rem;
   max-width: 50rem;
   margin: 4rem auto;
   padding: 0 1rem;
   color: light-dark(#000, #f5f5f5);
   background: light-dark(#fff, #000);
   font-family: 'IBM Plex Sans', sans-serif;
-}
-
-h1, h2, h3, nav, #skills li {
-  font-family: 'IBM Plex Mono', monospace;
-  font-weight: 400;
 }
 
 a {
@@ -75,13 +70,12 @@ address a, #skills li {
   border-radius: 0.5rem;
   color: light-dark(#000, #bfbfbf);
   text-decoration: none;
-  transition: 200ms ease-out;
+  transition: 150ms ease-in-out;
 }
 
 address a:hover, #skills li:hover {
   color: inherit;
   background: var(--chip);
-  scale: 1.015;
 }
 
 nav {
@@ -172,7 +166,7 @@ main {
 #experience span::before {
   content: '';
   flex: 1;
-  border: 1px dashed light-dark(#00000040, #555);
+  border: 0.5px dashed light-dark(#00000015, #555);
 }
 
 #experience ul {
@@ -206,7 +200,7 @@ section {
 #skills li:hover {
   border-radius: 0.6rem;
   background: light-dark(#e1e1e1, #373737);
-  cursor: crosshair;
+  cursor: pointer;
 }
 
 article {

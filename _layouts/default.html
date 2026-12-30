@@ -10,7 +10,7 @@
   <link rel="icon" href="/favicon.ico">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&family=IBM+Plex+Sans:wght@400;600&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&display=swap">
   <link rel="stylesheet" href="/style.css">
 </head>
 <body>
@@ -19,20 +19,18 @@
     <address>
       <a href="mailto:alex@alexmathers.com">Email</a>
       <a href="https://github.com/malecks">GitHub</a>
+      <a href="https://x.com/malecks"><s>Twitter</s> X</a>
       <a href="https://linkedin.com/in/malecks">LinkedIn</a>
     </address>
     <img src="/avatars/0.webp" alt="Alex Mathers">
   </header>
-  <hr>
   <nav>
     <a href="/"{% if page.url == '/' %} aria-current="page"{% endif %}>Projects</a>
     <a href="/resume/"{% if page.url == '/resume/' %} aria-current="page"{% endif %}>Resume</a>
   </nav>
-  <hr>
   <main>
 {{ content }}
   </main>
-  <hr>
   <footer>
     <strong>malecks.com</strong>
     &copy; {{ site.time | date: '%Y' }} Alex Mathers
