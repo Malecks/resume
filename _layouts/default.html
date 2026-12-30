@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="{{ page.description | default: '@Malecks - Alex Mathers' }}">
+  <meta name="theme-color" content="#fff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000" media="(prefers-color-scheme: dark)">
+  <title>{{ page.title | default: 'Malecks' }} - Alex Mathers</title>
+  <link rel="icon" href="/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&family=IBM+Plex+Sans:wght@400;600&display=swap">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header>
+    <h1>Alex Mathers</h1>
+    <address>
+      <a href="mailto:alex@alexmathers.com">Email</a>
+      <a href="https://github.com/malecks">GitHub</a>
+      <a href="https://linkedin.com/in/malecks">LinkedIn</a>
+    </address>
+    <img src="/avatars/0.webp" alt="Alex Mathers">
+  </header>
+  <hr>
+  <nav>
+    <a href="/"{% if page.url == '/' %} aria-current="page"{% endif %}>Projects</a>
+    <a href="/resume/"{% if page.url == '/resume/' %} aria-current="page"{% endif %}>Resume</a>
+  </nav>
+  <hr>
+  <main>
+{{ content }}
+  </main>
+  <hr>
+  <footer>
+    <strong>malecks.com</strong>
+    &copy; {{ site.time | date: '%Y' }} Alex Mathers
+  </footer>
+  <script>
+    const avatar = document.querySelector('header img')
+    const portrait = avatar.src
+    avatar.onmouseenter = () => avatar.src = `/avatars/${Math.floor(Math.random() * 10) + 1}.webp`
+    avatar.onmouseleave = () => avatar.src = portrait
+  </script>
+</body>
+</html>
