@@ -332,7 +332,6 @@ figcaption {
 
 footer {
   display: flex;
-  flex-wrap: wrap;
   margin-top: auto;
   justify-content: space-between;
   align-items: baseline;
@@ -369,5 +368,15 @@ footer a {
 
   figure div {
     flex-wrap: wrap;
+  }
+
+  footer p {
+    display: none;
+  }
+}
+
+@media (max-width: 420px) {
+  footer > a {
+    display: none;
   }
 }
