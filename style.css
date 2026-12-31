@@ -19,7 +19,7 @@ body {
   padding: 0 1rem;
   color: light-dark(hsl(0 0% 0%), hsl(0 0% 100% / 80%));
   background: light-dark(hsl(0 0% 100%), hsl(0 0% 5%));
-  font-family: 'IBM Plex Sans', sans-serif;
+  font-family: system-ui, sans-serif;
 }
 
 a {
@@ -273,10 +273,6 @@ article {
   gap: 2rem;
   margin: 0 2rem;
   line-height: 1.5;
-}
-
-article section :is(p, li, blockquote, figcaption), #experience {
-  font-family: 'IBM Plex Serif', serif;
 }
 
 article section li {
