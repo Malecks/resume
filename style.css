@@ -12,11 +12,10 @@
 body {
   display: flex;
   flex-direction: column;
-  gap: 2rem;
-  min-height: calc(100dvh - 6rem);
+  gap: 3rem;
+  min-height: calc(100dvh - 8rem);
   max-width: 50rem;
   margin: 4rem auto;
-  margin-bottom: 2rem;
   padding: 0 1rem;
   color: light-dark(hsl(0 0% 0%), hsl(0 0% 100% / 80%));
   background: light-dark(hsl(0 0% 100%), hsl(0 0% 5%));
@@ -32,19 +31,24 @@ a:hover {
 }
 
 body > header {
-  display: grid;
-  grid-template: auto 1fr / 1fr auto;
-  align-items: start;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
 }
 
 header h1 {
-  font-size: 1.35rem;
+  font-size: 1.5rem;
+  line-height: 1.25;
+}
+
+header a {
+  text-decoration: none;
 }
 
 header img {
-  grid-area: 1 / 2 / 3;
-  width: 110px;
-  height: 110px;
+  display: block;
+  width: 85px;
+  height: 85px;
   border-radius: 30%;
   box-shadow: 2px 2px 8px hsl(0 0% 0% / 15%);
   transition: 120ms ease-out;
@@ -75,26 +79,6 @@ address a, #skills li {
 address a:hover, #skills li:hover {
   color: inherit;
   background: light-dark(hsl(0 0% 0% / 5%), hsl(0 0% 100% / 10%));
-}
-
-nav {
-  display: flex;
-  gap: 2rem;
-  font-size: 1.35rem;
-}
-
-nav a {
-  opacity: 0.5;
-  text-decoration: none;
-}
-
-nav a:hover {
-  opacity: 0.75;
-}
-
-nav a[aria-current] {
-  opacity: 1;
-  text-decoration: underline;
 }
 
 main {
@@ -138,7 +122,7 @@ main {
   background: light-dark(hsl(0 0% 0% / 4%), hsl(0 0% 100% / 7%));
 }
 
-#projects img {
+#projects a > :is(img, div) {
   width: 6rem;
   height: 6rem;
   border-radius: 0.5rem;
@@ -146,9 +130,43 @@ main {
   transition: 200ms ease-out;
 }
 
-#projects a:hover img {
+#projects a:hover > :is(img, div) {
   border-radius: 0.62rem;
   scale: 1.05;
+}
+
+#projects div {
+  display: grid;
+  overflow: hidden;
+}
+
+#projects div img {
+  grid-area: 1 / 1;
+  width: 100%;
+}
+
+#projects img + img {
+  animation: dissolve 9.5s 8s infinite;
+}
+
+#projects img:nth-child(3) {
+  animation-delay: 6.5s;
+}
+
+#projects img:nth-child(4) {
+  animation-delay: 5s;
+}
+
+@keyframes dissolve {
+  5%, 47% {
+    opacity: 0;
+    filter: blur(1rem);
+  }
+
+  52% {
+    opacity: 1;
+    filter: none;
+  }
 }
 
 #projects strong {
@@ -197,6 +215,7 @@ main {
   flex-direction: column;
   gap: 2rem;
   list-style: none;
+  margin: 2rem 0;
 }
 
 #experience li {
@@ -231,7 +250,7 @@ section {
   gap: 1rem;
 }
 
-#skills ul {
+#skills {
   display: flex;
   flex-wrap: wrap;
   gap: 0.5rem;
@@ -260,7 +279,7 @@ article section :is(p, li, blockquote, figcaption), #experience {
   font-family: 'IBM Plex Serif', serif;
 }
 
-article li {
+article section li {
   margin: 0 1rem;
 }
 
@@ -313,8 +332,14 @@ figcaption {
 
 footer {
   display: flex;
+  flex-wrap: wrap;
   margin-top: auto;
   justify-content: space-between;
+  align-items: baseline;
+}
+
+footer a {
+  text-decoration: none;
 }
 
 @media (hover: none) {
@@ -328,11 +353,6 @@ footer {
   header img {
     width: 80px;
     height: 80px;
-  }
-
-  nav {
-    gap: 2rem;
-    font-size: 1.2em;
   }
 
   #experience strong {

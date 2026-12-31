@@ -15,23 +15,24 @@
 </head>
 <body>
   <header>
-    <h1>Alex Mathers</h1>
+    <a href="/">
+      <img src="/avatars/0.webp" alt="Alex Mathers">
+    </a>
+    <div>
+      <a href="/"><h1>Malecks</h1></a>
+      <p>Product Design @ Wealthsimple</p>
+    </div>
+  </header>
+  <main>
+{{ content }}
+  </main>
+  <footer>
+    <a href="/"><strong>malecks.com</strong></a>
     <address>
       <a href="https://github.com/malecks">GitHub</a>
       <a href="https://x.com/malecks"><s>Twitter</s> X</a>
       <a href="https://linkedin.com/in/malecks">LinkedIn</a>
     </address>
-    <img src="/avatars/0.webp" alt="Alex Mathers">
-  </header>
-  <nav>
-    <a href="/"{% if page.url == '/' %} aria-current="page"{% endif %}>Projects</a>
-    <a href="/resume/"{% if page.url == '/resume/' %} aria-current="page"{% endif %}>Resume</a>
-  </nav>
-  <main>
-{{ content }}
-  </main>
-  <footer>
-    <strong>malecks.com</strong>
     &copy; {{ site.time | date: '%Y' }} Alex Mathers
   </footer>
   <script>
