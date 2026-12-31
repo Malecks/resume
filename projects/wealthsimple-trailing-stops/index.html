@@ -5,9 +5,19 @@ description: A stop loss that follows the price up
 ---
 <section>
   <p>A trailing stop sets your stop a dollar amount or percentage below the price, and moves it up as the price rises. It never moves down, so it protects your gains if the stock turns. It's hard to picture from a number alone, so I added a chart to the order ticket that simulates the trail, and you can see where your stop would sit before you place the order.</p>
-  <p>As the product designer, I designed and prototyped it, worked closely with engineering to ship it, and shipped small PRs and adjustments to its design and behaviour on my own.</p>
   <figure>
     <video src="trailing-stop.mp4" aria-label="Setting a trail on a sell order as the simulated stop follows the price" width="1280" height="740" autoplay muted loop playsinline></video>
     <figcaption>Setting up a trailing stop sell, with the simulated trail on the chart</figcaption>
+  </figure>
+  <p>Some things that I like...</p>
+  <ul>
+    <li>There's a little red pulse whenever the simulated Stop price triggers</li>
+    <li>The trailing edge of the graph lines blur and fade away on the left third of the graph</li>
+    <li>By default, the graph opens to the side, but you can drag it anywhere or even dock it at the bottom of the order ticket</li>
+    <li>A nice, glassy close button appears only on hover</li>
+  </ul>
+  <figure>
+    <video src="docking.mp4" aria-label="Dragging the simulated chart across the page until it docks under the order ticket" width="1080" height="1080" autoplay muted loop playsinline></video>
+    <figcaption>Drag the chart anywhere, or dock it under the order ticket</figcaption>
   </figure>
 </section>

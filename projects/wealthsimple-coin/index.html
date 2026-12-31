@@ -4,8 +4,8 @@ title: The Coin
 description: A coin you can flick on the Wealthsimple home screen
 ---
 <section>
-  <p>A small bit of delight at the bottom of home in the Wealthsimple iOS app. It's a real 3D coin, rendered in Metal, that you can flick and spin. The more you play with it, the more it wears down, and pressing and holding it brings it back to new.</p>
-  <p>As the product designer, I designed and prototyped it, worked closely with engineering to ship it, and shipped small PRs and adjustments to its design and behaviour on my own.</p>
+  <p>A small bit of delight at the bottom of home in the new Wealthsimple native app. This iteration of the coin improves on the client favourite version in our React Native app.</p>
+  <p>Working with Claude, I iterated on a real 3D model of a gold coin, rendered in Metal. I tuned the lighting to get a perfect edge highlight and the best legibility while the coin is at rest. While spinning it picks up neon highlights for a bit of contrast and environment; this helped match our existing coin and other 3D assets.</p>
   <figure>
     <div>
       <video src="new.mp4" aria-label="Spinning the coin at the bottom of the home screen" width="558" height="1080" autoplay muted loop playsinline></video>
@@ -13,4 +13,14 @@ description: A coin you can flick on the Wealthsimple home screen
     </div>
     <figcaption>Flicking and spinning the coin on home</figcaption>
   </figure>
+  <p>Some things that I like...</p>
+  <ul>
+    <li>Every flick triggers a bit of haptic feedback</li>
+    <li>Swiping across the screen triggers a spin the moment you hit the edge of the coin</li>
+    <li>The coin has a subtle rubber-banding motion in the direction of your flick</li>
+    <li>You can flick the coin in any direction, and catch it mid-flip to send it spinning along its edge or another axis</li>
+    <li>As the coin runs out of momentum, it gracefully spins to its original orientation</li>
+    <li>The more you play with the coin, the more wear builds up. The wear was built using a 1989 Canadian loonie as reference</li>
+    <li>In development environments the wear takes only a few spins to build, in prod it will take weeks</li>
+  </ul>
 </section>
